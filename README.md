@@ -25,11 +25,11 @@ https://imagroup.com/machines/tile-x/
 
 ### 2-axis robotic arm inverse kinematics implementation
 
-![Project 1 Screenshot](project_1_screenshot_url)
+https://imagroup.com/machines/xtrema-series/
 
 ### Xtrema PWD
 
-![Project 1 Screenshot](project_1_screenshot_url)
+https://imagroup.com/machines/xtrema-pwd-series/
 
 ## Bachelor/Master Projects
 
