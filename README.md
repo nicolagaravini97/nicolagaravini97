@@ -29,23 +29,23 @@ I'm an **automation software developer** at IMA Life, working on machines for as
 
 ## University Projects
 
-### [Self-Balancing Robot](repo_link)
+### [Self-Balancing Robot](https://github.com/nicolagaravini97/self-balancing-robot)
 Bachelor thesis on modelling and controlling a self-balancing robot.
 `MATLAB` `Simulink` `Control Systems`
 
-### [Fruit Inspection](repo_link)
+### [Fruit Inspection](https://github.com/nicolagaravini97/fruit-inspection)
 Computer vision project with three inspection tasks on apples and kiwis.
 `Python` `Computer vision`
 
-### [Hexacopter](repo_link)
+### [Hexacopter](https://github.com/nicolagaravini97/hexacopter)
 Design and 3D printing of a hexacopter. [Your part and the result.]
 `[CAD tool]` `3D Printing`
 
 ## High School Projects
 
-### [TARS](repo_link)
+### [TARS](https://github.com/nicolagaravini97/TARS)
 Arduino replica of the robot from *Interstellar*, with infrared distance sensing, magnetometer orientation and servo-driven crankshaft movement.
 `Arduino` `3D Printing`
 
-### [Christopher](repo_link)
-[What it is, what you did, what worked.]
+### [Christopher](https://github.com/nicolagaravini97/Christopher)
+[Work in progress]
