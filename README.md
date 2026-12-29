@@ -35,7 +35,7 @@ Bachelor thesis on modelling and controlling a self-balancing robot.
 
 ### [Fruit Inspection](repo_link)
 Computer vision project with three inspection tasks on apples and kiwis.
-`[languages and libraries]`
+`Python` `Computer vision`
 
 ### [Hexacopter](repo_link)
 Design and 3D printing of a hexacopter. [Your part and the result.]
@@ -45,7 +45,7 @@ Design and 3D printing of a hexacopter. [Your part and the result.]
 
 ### [TARS](repo_link)
 Arduino replica of the robot from *Interstellar*, with infrared distance sensing, magnetometer orientation and servo-driven crankshaft movement.
-`Arduino` `3D Printing` `LEGO Technic`
+`Arduino` `3D Printing`
 
 ### [Christopher](repo_link)
 [What it is, what you did, what worked.]
