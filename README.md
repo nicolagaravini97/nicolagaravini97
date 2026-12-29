@@ -21,15 +21,15 @@ I'm a passionate **[Your Job Title / Developer Role]** with experience in **[tec
 
 ### Tile-X
 
-https://imagroup.com/machines/tile-x/
+[Tile-X](https://imagroup.com/machines/tile-x/)
 
 ### 2-axis robotic arm inverse kinematics implementation
 
-https://imagroup.com/machines/xtrema-series/
+[Xtrema](https://imagroup.com/machines/xtrema-series/)
 
 ### Xtrema PWD
 
-https://imagroup.com/machines/xtrema-pwd-series/
+[Xtrema PWD](https://imagroup.com/machines/xtrema-pwd-series/)
 
 ## Bachelor/Master Projects
 
