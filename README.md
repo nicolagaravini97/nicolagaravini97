@@ -9,7 +9,7 @@ I'm an **automation software developer** at IMA Life, working on machines for as
 - 🔭 Working on: Tile-X, an aseptic fill-finish machine
 - 🌱 Learning: Dutch, and keeping up with modern C++
 - 🗣️ Languages: Italian, English, Dutch (learning)
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/nicola-garavini-54955a421) · nicola.garavini97@gmail.com
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/nicola-garavini-54955a421)
 
 ## Skills
 
