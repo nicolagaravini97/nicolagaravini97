@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm an **automation software developer** at IMA Life, working on machines for aseptic pharmaceutical processing. I enjoy problems where software meets moving hardware: automation, robotics and control.
+I'm an automation software developer at IMA Life, working on machines for aseptic pharmaceutical processing. I enjoy problems where software meets moving hardware: automation, robotics and control.
 
 - 🔭 Working on: Tile-X, an aseptic fill-finish machine
 - 🌱 Learning: Dutch, and keeping up with modern C++
@@ -23,9 +23,9 @@ I'm an **automation software developer** at IMA Life, working on machines for as
 
 ## Work Projects
 
-- **[Tile-X](https://imagroup.com/machines/tile-x/)**: gloveless aseptic fill-finish using magnetic levitation. My role: [what you build].
-- **[Xtrema](https://imagroup.com/machines/xtrema-series/)**: high-speed aseptic vial filling and stoppering. I implemented inverse kinematics for a 2-axis robotic arm.
-- **[Xtrema PWD](https://imagroup.com/machines/xtrema-pwd-series/)**: aseptic powder micro-dosing and stoppering. My role: [what you build].
+- **[Tile-X](https://imagroup.com/machines/tile-x/)**: software architecture design, implementation of Planar Motors technology (communication with supplier, design of the new libraries)
+- **[2-axis robotic arm](https://imagroup.com/machines/xtrema-series/)**: implemented inverse kinematics for a 2-axis robotic arm for an high-speed aseptic vial machine, to allow vials filling during their movement.
+- **[Xtrema PWD](https://imagroup.com/machines/xtrema-pwd-series/)**: lead developer for an aseptic powder micro-dosing and stoppering machine, handling the communication with clients, for the definition of the machine functionalities and after-sales upgrades.
 
 ## University Projects
 
@@ -38,7 +38,7 @@ Computer vision project with three inspection tasks on apples and kiwis.
 `Python` `Computer vision`
 
 ### [Hexacopter](https://github.com/nicolagaravini97/hexacopter)
-Design and 3D printing of a hexacopter. [Your part and the result.]
+Design and 3D printing of a hexacopter.
 `[CAD tool]` `3D Printing`
 
 ## High School Projects
@@ -48,4 +48,4 @@ Arduino replica of the robot from *Interstellar*, with infrared distance sensing
 `Arduino` `3D Printing`
 
 ### [Christopher](https://github.com/nicolagaravini97/Christopher)
-[Work in progress]
+First Arduino project, named after the Turing machine in *The imitation game*.
