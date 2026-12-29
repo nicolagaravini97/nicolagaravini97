@@ -39,7 +39,7 @@ I'm a passionate **[Your Job Title / Developer Role]** with experience in **[tec
 
 **[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
 
-### Computer vision
+### Fruit inspection
 
 ![Project 1 Screenshot](project_1_screenshot_url)
 
@@ -58,18 +58,6 @@ I'm a passionate **[Your Job Title / Developer Role]** with experience in **[tec
 ![Project 1 Screenshot](project_1_screenshot_url)
 
 **[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
-
-### Joystick arm
-
-![Project 1 Screenshot](project_1_screenshot_url)
-
-**[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
-
-### Remotely controlled hand
-
-![Project 1 Screenshot](project_1_screenshot_url)
-
-**[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
 
 ### Christopher
 
