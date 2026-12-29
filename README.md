@@ -21,7 +21,7 @@ I'm a passionate **[Your Job Title / Developer Role]** with experience in **[tec
 
 ### Tile-X
 
-![Project 1 Screenshot](project_1_screenshot_url)
+https://imagroup.com/machines/tile-x/
 
 ### 2-axis robotic arm inverse kinematics implementation
 
