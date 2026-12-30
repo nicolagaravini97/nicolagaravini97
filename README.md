@@ -1,6 +1,6 @@
 # Hi there, I'm Nicola Garavini 👋
 
-![Banner](your_banner_image_url_here)
+![Banner](media/hexacopter.jpg)
 
 ## About Me
 
