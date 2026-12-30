@@ -24,8 +24,8 @@ I'm an automation software developer at IMA Life, working on machines for asepti
 ## Work Projects
 
 - **[Tile-X](https://imagroup.com/machines/tile-x/)**: software architecture design, implementation of Planar Motors technology (communication with supplier, design of the new libraries)
-- **[2-axis robotic arm](https://imagroup.com/machines/xtrema-series/)**: implemented inverse kinematics for a 2-axis robotic arm for an high-speed aseptic vial machine, to allow vials filling during their movement.
-- **[Xtrema PWD](https://imagroup.com/machines/xtrema-pwd-series/)**: lead developer for an aseptic powder micro-dosing and stoppering machine, handling the communication with clients, for the definition of the machine functionalities and after-sales upgrades.
+- **[2-axis robotic arm](https://imagroup.com/machines/xtrema-series/)**: implemented inverse kinematics for a 2-axis robotic arm for an high-speed aseptic vial machine, to allow vials filling during movement
+- **[Xtrema PWD](https://imagroup.com/machines/xtrema-pwd-series/)**: lead developer for an aseptic powder micro-dosing and stoppering machine, handling the communication with clients, for the definition of the machine functionalities and after-sales upgrades
 
 ## University Projects
 
@@ -39,13 +39,14 @@ Computer vision project with three inspection tasks on apples and kiwis.
 
 ### [Hexacopter](https://github.com/nicolagaravini97/hexacopter)
 Design and 3D printing of a hexacopter.
-`[CAD tool]` `3D Printing`
+`CREO` `3D Printing`
 
 ## High School Projects
 
 ### [TARS](https://github.com/nicolagaravini97/TARS)
 Arduino replica of the robot from *Interstellar*, with infrared distance sensing, magnetometer orientation and servo-driven crankshaft movement.
-`Arduino` `3D Printing`
+`Arduino` `C++` `3D Printing`
 
 ### [Christopher](https://github.com/nicolagaravini97/Christopher)
 First Arduino project, named after the Turing machine in *The imitation game*.
+`Arduino` `C++`
